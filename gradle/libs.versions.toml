@@ -22,6 +22,7 @@ worldedit = "7.4.0" # https://modrinth.com/plugin/worldedit/versions?l=bukkit
 griefprevention = "18.0.0" # https://jitpack.io/#GriefPrevention/GriefPrevention
 towny = "0.102.0.0" # https://github.com/TownyAdvanced/Towny?tab=readme-ov-file#current-recommended-versions
 factions = "4.5.1" # https://www.spigotmc.org/resources/factionsuuid.1035/
+factionsx = "1.2-STABLE" # https://www.spigotmc.org/resources/factionsx.83459/
 lands = "7.25.14" # https://github.com/Angeschossen/LandsAPI/wiki
 skyblock = "2025.1" # https://bg-software.com/superiorskyblock/
 plotsquared = "7.5.11" # https://intellectualsites.gitbook.io/plotsquared/api/api-documentation
@@ -103,6 +104,7 @@ lands = { module = "com.incredibleplugins:lands-api", version.ref = "lands" }
 
 ## Faction Plugins
 factionsuuid = { module = "dev.kitteh:factions", version.ref = "factions" }
+factionsx = { module = "net.prosavage.factionsx:FactionsX", version.ref = "factionsx" }
 
 ## Skyblock Plugins
 superiorskyblock = { module = "com.bgsoftware:SuperiorSkyblockAPI", version.ref = "skyblock" }
@@ -144,7 +146,8 @@ protection = [
 ]
 
 factions = [
-    "factionsuuid"
+    "factionsuuid",
+    "factionsx"
 ]
 
 claims = [

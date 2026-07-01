@@ -13,6 +13,7 @@ import com.badbones69.crazyenchantments.paper.support.claim.lands.LandsImpl;
 import com.badbones69.crazyenchantments.paper.support.claim.plotsquared.PlotSquaredImpl;
 import com.badbones69.crazyenchantments.paper.support.claim.towny.TownyImpl;
 import com.badbones69.crazyenchantments.paper.support.factions.uuid.FactionsUUIDImpl;
+import com.badbones69.crazyenchantments.paper.support.factionsx.FactionsXImpl;
 import com.badbones69.crazyenchantments.paper.support.parties.mcmmo.McMMOImpl;
 import com.badbones69.crazyenchantments.paper.support.protection.griefprevention.GriefPreventionImpl;
 import com.badbones69.crazyenchantments.paper.support.protection.worldguard.WorldGuardImpl;
@@ -67,6 +68,7 @@ public class SupportUtils {
 
                 // faction plugins
                 new FactionsUUIDImpl(),
+                new FactionsXImpl(),
 
                 // plot plugins
                 new PlotSquaredImpl(),

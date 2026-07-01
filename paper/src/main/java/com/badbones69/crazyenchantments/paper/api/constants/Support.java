@@ -13,6 +13,7 @@ public class Support {
 
     // faction plugins
     public static final FusionKey factions_uuid = FusionKey.key("crazyenchantments", "FactionsUUID");
+    public static final FusionKey factionsx = FusionKey.key("crazyenchantments", "FactionsX");
 
     // plot plugins
     public static final FusionKey plotsquared = FusionKey.key("crazyenchantments", "PlotSquared");

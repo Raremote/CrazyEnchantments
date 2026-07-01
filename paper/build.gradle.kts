@@ -5,6 +5,8 @@ plugins {
 project.group = "${rootProject.group}.paper"
 
 repositories {
+    flatDir { dirs("$rootDir/libs") }
+
     exclusiveContent {
         forRepository {
             maven("https://dependency.download/releases")

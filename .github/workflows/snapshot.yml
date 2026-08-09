@@ -5,16 +5,17 @@ on:
 
   push:
     branches:
-      - dev
+      - main
 
 jobs:
   build:
     uses: Crazy-Crew/.github/.github/workflows/build.yml@main
 
     with:
-      branch: dev
+      status: "beta"
+      branch: main
 
     secrets:
-      webhook: ${{ secrets.CM_WEBHOOK }}
+      webhook: ${{ secrets.CE_WEBHOOK }}
       modrinth_token: ${{ secrets.MODRINTH_TOKEN }}
       hangar_token: ${{ secrets.HANGAR_KEY }}
